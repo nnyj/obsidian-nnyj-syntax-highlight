@@ -20,7 +20,7 @@ CM6 syntax decorations for markdown notes in Obsidian. Highlights colons, arrows
 | Arrow | `--> <--` | `nnyj-arrow` |
 | Parentheses | `(text)` | `nnyj-bracket` |
 
-Table cells starting with 🔴, 🟡 or 🟢 get a matching background. Columns shade red (lowest) to green (highest) by the number each cell starts with, after an optional `~` or `$`. `↓` in the header flips the scale. Other cells are skipped.
+Table cells starting with 🔴, 🟡 or 🟢 get a matching background. Columns shade red (lowest) to green (highest) by the number each cell starts with, after an optional `~` or `$`. A `K`, `M`, `B` or `T` suffix scales the number, `983K` < `1M`. Columns of `YYYY-MM-DD` dates shade blue by age instead: strongest up to 7 days, then 30, 90 and 180 days, older dates get no color. `↓` in the header flips the scale. Other cells are skipped.
 
 Fenced code blocks and inline code are skipped.
 

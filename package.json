@@ -1,6 +1,6 @@
 {
   "name": "obsidian-nnyj-syntax-highlight",
-  "version": "1.2.2",
+  "version": "1.2.3",
   "description": "CM6 syntax decorations for colons, arrows, comments, and brackets in markdown notes.",
   "main": "main.js",
   "type": "module",

@@ -1,7 +1,7 @@
 import { Plugin } from 'obsidian';
 import { ViewPlugin, Decoration, EditorView, ViewUpdate, DecorationSet } from '@codemirror/view';
 import { RangeSetBuilder, Text, type Range } from '@codemirror/state';
-import { cellLevels } from './table_levels';
+import { cellLevels, LEVEL_COLORS } from './table_levels';
 
 interface Pattern {
   re: () => RegExp;
@@ -113,7 +113,7 @@ function buildDecorations(view: EditorView): DecorationSet {
   return builder.finish();
 }
 
-const LEVEL_CLASSES = [0, 1, 2, 3, 4].map(level => `nnyj-level-${level}`);
+const LEVEL_CLASSES = LEVEL_COLORS.map((_, level) => `nnyj-level-${level}`);
 const RE_ROW = /^\s*\|.*\|\s*$/;
 const RE_SEP = /^\s*\|[\s:|-]+\|\s*$/;
 
