@@ -197,6 +197,11 @@ const highlightPlugin = ViewPlugin.fromClass(
 
 export default class NnyjSyntaxHighlight extends Plugin {
   onload() {
+    const level_style = document.head.createEl('style', {
+      text: LEVEL_CLASSES.map((cls, level) =>
+        `.markdown-rendered td.${cls}, .markdown-source-view.mod-cm6 .cm-content .${cls} { background-color: ${LEVEL_COLORS[level]}; }`).join('\n'),
+    });
+    this.register(() => level_style.remove());
     this.registerEditorExtension([highlightPlugin, tablePlugin]);
     this.registerMarkdownPostProcessor(element => element.querySelectorAll('table').forEach(shadeTable));
     this.app.workspace.onLayoutReady(() => {
